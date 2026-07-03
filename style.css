@@ -1,0 +1,38 @@
+body {
+    background-color: aqua;
+}
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 12px 16px;
+    navigation: auto;
+    display: flex;
+    padding: none;
+    overflow:scroll;
+    font-family: Arial, Helvetica, sans-serif;
+    position: fixed;
+
+        
+}
+li a{
+padding: 40px;
+text-decoration: none;
+}
+#sign {
+    position:absolute;
+    right: 10px;
+    border: 10;
+    background-color: goldenrod;
+}
+
+h3 {
+    text-underline-position: below;
+    text-align:center;
+    padding-bottom: 20px;
+    padding: 20px;
+    border: 20px;
+
+}
+h1 {
+    text-align: center;
+}
